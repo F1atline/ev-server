@@ -1,4 +1,17 @@
 {
+  "Firebase": {
+    "type": "",
+    "projectID": "",
+    "privateKeyID": "",
+    "privateKey": "",
+    "clientEmail": "",
+    "clientID": "",
+    "authURI": "",
+    "tokenURI": "",
+    "authProviderX509CertURL": "",
+    "clientX509CertURL": "",
+    "databaseURL": ""
+  },
   "Crypto": {
     "key": "ShVmYq3t6w9z$C&F)H@McQfTjWnZr4u7",
     "algorithm": "aes-256-ctr"
@@ -22,7 +35,7 @@
       "protocol": "ws",
       "host": "server",
       "port": 8010,
-      "debug": false
+      "debug": true
     }
   ],
   "CentralSystemRestService": {
@@ -35,9 +48,9 @@
     "userTechnicalTokenLifetimeDays": 365,
     "passwordWrongNumberOfTrial": 3,
     "passwordBlockedWaitTimeMin": 5,
-    "captchaSecretKey": "6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe",
+    "captchaSecretKey": "6LdGIhQsAAAAAECDq_0B-GqzQPTtZqmAIpnLv73h",
     "captchaScore": 0.25,
-    "debug": false
+    "debug": true
   },
   "CentralSystemFrontEnd": {
     "protocol": "http",
@@ -55,6 +68,12 @@
     "port": 9090,
     "debug": false
   },
+  "OICPService": {
+    "protocol": "http",
+    "host": "localhost",
+    "port": 9080,
+    "debug": false
+  },
   "ODataService": {
     "protocol": "http",
     "host": "server",
@@ -62,13 +81,16 @@
     "debug": false
   },
   "WSDLEndpoint": {
-    "baseUrl": "http://server:8000"
+    "baseUrl": "http://server:8000",
+    "baseSecureUrl": "http://server:8000"
   },
   "JsonEndpoint": {
-    "baseUrl": "ws://server:8010"
+    "baseUrl": "ws://server:8010",
+    "baseSecureUrl": "ws://server:8010"
   },
   "OCPIEndpoint": {
-    "baseUrl": "http://server:9090"
+    "baseUrl": "http://server:9090",
+    "baseSecureUrl": "http://server:9090"
   },
   "AsyncTask": {
     "active": true,
@@ -76,7 +98,7 @@
   },
   "Storage": {
     "implementation": "mongodb",
-    "uri": null,
+    "uri": "mongodb://evse-user:evse-user-pwd@mongodb:27017/evse?replicaSet=rs0",
     "host": "mongodb",
     "port": 27017,
     "user": "evse-user",
@@ -95,18 +117,18 @@
     "smtp": {
       "from": "e-mobility@sap.com",
       "host": "mailserver",
-      "port": 587,
+      "port": 1025,
       "secure": false,
-      "requireTLS": true,
+      "requireTLS": false,
       "user": "evse-mail-user",
       "password": "evse-mail-pwd"
     },
     "smtpBackup": {
       "from": "e-mobility@sap.com",
       "host": "mailserver",
-      "port": 587,
+      "port": 1025,
       "secure": false,
-      "requireTLS": true,
+      "requireTLS": false,
       "user": "evse-mail-user",
       "password": "evse-mail-pwd"
     }
@@ -269,5 +291,14 @@
   },
   "Logging": {
     "logLevel": "D"
+  },
+  "Monitoring": {
+    "implementation": "prometheus",
+    "protocol": "http",
+    "host": "localhost",
+    "port": 9091
+  },
+  "Cache": {
+    "ttlSeconds": 300
   }
 }
