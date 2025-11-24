@@ -25,7 +25,7 @@
       "type": "ocpp",
       "implementation": "soap",
       "protocol": "http",
-      "host": "server",
+      "host": "evio-charge.ru",
       "port": 8000,
       "debug": false
     },
@@ -33,14 +33,14 @@
       "type": "ocpp",
       "implementation": "json",
       "protocol": "ws",
-      "host": "server",
+      "host": "evio-charge.ru",
       "port": 8010,
       "debug": true
     }
   ],
   "CentralSystemRestService": {
     "protocol": "http",
-    "host": "server",
+    "host": "0.0.0.0",
     "port": 81,
     "userTokenKey": "s3A9js135sdf384hgj384ku38lilckjflskdjf2797boeiBhxQDM1GInRith",
     "userTokenLifetimeHours": 12,
@@ -54,43 +54,43 @@
   },
   "CentralSystemFrontEnd": {
     "protocol": "http",
-    "host": "localhost",
-    "port": 3080
+    "host": "evio-charge.ru",
+    "port": 80
   },
   "CentralSystemServer": {
     "protocol": "http",
-    "host": "server",
+    "host": "0.0.0.0",
     "port": 81
   },
   "OCPIService": {
     "protocol": "http",
-    "host": "server",
+    "host": "evio-charge.ru",
     "port": 9090,
     "debug": false
   },
   "OICPService": {
     "protocol": "http",
-    "host": "localhost",
+    "host": "evio-charge.ru",
     "port": 9080,
     "debug": false
   },
   "ODataService": {
     "protocol": "http",
-    "host": "server",
+    "host": "evio-charge.ru",
     "port": 9292,
     "debug": false
   },
   "WSDLEndpoint": {
-    "baseUrl": "http://server:8000",
-    "baseSecureUrl": "http://server:8000"
+    "baseUrl": "http://evio-charge.ru:8000",
+    "baseSecureUrl": "http://evio-charge.ru:8000"
   },
   "JsonEndpoint": {
-    "baseUrl": "ws://server:8010",
-    "baseSecureUrl": "ws://server:8010"
+    "baseUrl": "ws://evio-charge.ru:8010",
+    "baseSecureUrl": "ws://evio-charge.ru:8010"
   },
   "OCPIEndpoint": {
-    "baseUrl": "http://server:9090",
-    "baseSecureUrl": "http://server:9090"
+    "baseUrl": "http://evio-charge.ru:9090",
+    "baseSecureUrl": "http://evio-charge.ru:9090"
   },
   "AsyncTask": {
     "active": true,
